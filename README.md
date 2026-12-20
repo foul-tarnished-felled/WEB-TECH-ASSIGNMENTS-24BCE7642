@@ -26,20 +26,24 @@ WEB-TECH-ASSIGNMENTS-24BCE7642/
     ├── lab-01/
     │   ├── index.html                  # Lab Q1: Basic webpage layout
     │   └── form.html                   # Lab Q2: Student information form
-    └── lab-02/
+    └── lab-02 DONE IN CLASS/
         ├── login/
         │   ├── index.html              # Lab 2 Q1: Login form (Google Fonts + FontAwesome)
         │   └── styles.css
         └── create-account/
             ├── index.html              # Lab 2 Q2: Create Account form
             └── styles.css
+    └── lab-03/
+        ├── experiment-01/              # Lab 3 Exp 1: Expanding Cards (HTML, CSS, JS)
+        └── experiment-02/              # Lab 3 Exp 2: Content Placeholder (HTML, CSS, JS)
 └── screenshots/                        # Output screenshots organized by Theory & Lab
     ├── theory/
     │   ├── exercise-01/
     │   └── exercise-02/
     └── lab/
         ├── lab-01/
-        └── lab-02/
+        ├── lab-02/
+        └── lab-03/
 ```
 
 ---
@@ -66,8 +70,12 @@ WEB-TECH-ASSIGNMENTS-24BCE7642/
 2. [form.html](lab/lab-01/form.html) — Student Information Form (`<fieldset>`, `<legend>`, text, email, number, radio, dropdown, submit/reset)
 
 ### Lab 02 — HTML & External CSS
-1. [Login Form](lab/lab-02/login/index.html) ([styles.css](lab/lab-02/login/styles.css)) — Gradient login card using Google Fonts (`Poppins`) and FontAwesome icons
-2. [Create Account Form](lab/lab-02/create-account/index.html) ([styles.css](lab/lab-02/create-account/styles.css)) — Centered two-column registration form with range slider and external CSS
+1. [Login Form](lab/lab-02%20DONE%20IN%20CLASS/login/index.html) ([styles.css](lab/lab-02%20DONE%20IN%20CLASS/login/styles.css)) — Gradient login card using Google Fonts (`Poppins`) and FontAwesome icons
+2. [Create Account Form](lab/lab-02%20DONE%20IN%20CLASS/create-account/index.html) ([styles.css](lab/lab-02%20DONE%20IN%20CLASS/create-account/styles.css)) — Centered two-column registration form with range slider and external CSS
+
+### Lab 03 — Advanced CSS & Basic JavaScript
+1. [Expanding Cards](lab/lab-03/experiment-01/index.html) ([styles.css](lab/lab-03/experiment-01/styles.css), [script.js](lab/lab-03/experiment-01/script.js)) — Interactive flex-panel cards that expand on click
+2. [Content Placeholder](lab/lab-03/experiment-02/index.html) ([styles.css](lab/lab-03/experiment-02/styles.css), [script.js](lab/lab-03/experiment-02/script.js)) — Animated skeleton loading card populated via JavaScript `setTimeout`
 
 ---
 
@@ -102,6 +110,12 @@ WEB-TECH-ASSIGNMENTS-24BCE7642/
   ![Lab 02 Login Form](screenshots/lab/lab-02/login.png)
 - **create-account/index.html**
   ![Lab 02 Create Account Form](screenshots/lab/lab-02/create-account.png)
+
+### Lab 03
+- **experiment-01 (Expanding Cards)**
+  ![Lab 03 Experiment 1 Expanding Cards](screenshots/lab/lab-03/experiment-01.png)
+- **experiment-02 (Content Placeholder)**
+  ![Lab 03 Experiment 2 Content Placeholder](screenshots/lab/lab-03/experiment-02.png)
 
 ---
 
